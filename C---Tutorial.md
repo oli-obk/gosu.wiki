@@ -1,5 +1,5 @@
 # C++ Tutorial
-
+> test by p81sunshine
 ## Source Code
 
 The code for the complete game, together with the required media files, can be found in the Gosu distribution of your choice ('examples/Tutorial.cpp'). To run the game, setup a new project as seen in [[Getting Started on OS X]], [[Getting Started on Windows]] or [[Getting Started on Linux]], respectively, and use `Tutorial.cpp` as the only source file. Take care so that the resulting game can find the resource files in the same folder (`examples/media`).
